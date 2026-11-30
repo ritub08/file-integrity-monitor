@@ -1,0 +1,10 @@
+[Unit]
+Description=File Integrity Monitoring System
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/file-integrity-monitor
+ExecStart=/bin/bash %h/file-integrity-monitor/scripts/fim_monitor.sh
+SuccessExitStatus=1
+UMask=0077
+NoNewPrivileges=true

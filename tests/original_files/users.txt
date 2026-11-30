@@ -1,0 +1,5 @@
+# Authorized Company Users
+admin:administrator
+soc_analyst:security
+developer:engineering
+auditor:compliance

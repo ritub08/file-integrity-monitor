@@ -1,0 +1,9 @@
+COMPANY SECURITY POLICY
+Version: 1.0
+
+1. Multi-factor authentication is mandatory.
+2. Unauthorized access is prohibited.
+3. Security logging must remain enabled.
+4. Critical files must be monitored.
+5. Security incidents must be reported.
+6. Root access must be restricted.

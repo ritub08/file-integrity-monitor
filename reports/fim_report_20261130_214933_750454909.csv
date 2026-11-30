@@ -1,0 +1,4 @@
+Timestamp,Severity,Event,File
+"2026-11-30 21:46:01 +0530","HIGH","DELETED","monitored_files/security_policy.txt"
+"2026-11-30 21:46:01 +0530","MEDIUM","MODIFIED","monitored_files/server.conf"
+"2026-11-30 21:46:01 +0530","MEDIUM","NEW_FILE","monitored_files/unauthorized_script.sh"

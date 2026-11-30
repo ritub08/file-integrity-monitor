@@ -1,0 +1,11 @@
+[Unit]
+Description=Run File Integrity Monitor Every Minute
+
+[Timer]
+OnActiveSec=10s
+OnUnitActiveSec=60s
+AccuracySec=1s
+Unit=fim-monitor.service
+
+[Install]
+WantedBy=timers.target

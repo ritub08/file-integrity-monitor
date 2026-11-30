@@ -1,0 +1,35 @@
+========================================
+     FILE INTEGRITY SECURITY REPORT
+========================================
+Generated: 2026-11-30 21:49:33 +0530
+Scope: All recorded log events
+----------------------------------------
+SECURITY INCIDENT DETAILS
+----------------------------------------
+Timestamp : 2026-11-30 21:46:01 +0530
+Severity  : HIGH
+Event     : DELETED
+File      : monitored_files/security_policy.txt
+----------------------------------------
+Timestamp : 2026-11-30 21:46:01 +0530
+Severity  : MEDIUM
+Event     : MODIFIED
+File      : monitored_files/server.conf
+----------------------------------------
+Timestamp : 2026-11-30 21:46:01 +0530
+Severity  : MEDIUM
+Event     : NEW_FILE
+File      : monitored_files/unauthorized_script.sh
+----------------------------------------
+           SECURITY SUMMARY
+========================================
+Recorded Scans   : 1
+Modified Events  : 1
+Deleted Events   : 1
+New File Events  : 1
+High Severity    : 1
+Medium Severity  : 2
+Error Events     : 0
+Total Incidents  : 3
+========================================
+Note: Repeated detections are counted.
